@@ -1,0 +1,13 @@
+# React / Vite
+client/node_modules
+client/dist
+client/.env*
+
+# .NET
+server/**/bin
+server/**/obj
+
+# IDE / OS
+.vscode
+.idea
+.DS_Store

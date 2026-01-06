@@ -1,0 +1,6 @@
+@CarTechStatus.Api_HostAddress = http://localhost:5208
+
+GET {{CarTechStatus.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
